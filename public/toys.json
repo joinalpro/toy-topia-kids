@@ -1,0 +1,75 @@
+[
+  {
+    "toyId": 1,
+    "toyName": "Lego Classic Bricks",
+    "sellerName": "Toys R Us Local",
+    "sellerEmail": "contact@toysruslocal.com",
+    "price": 49.99,
+    "rating": 4.7,
+    "availableQuantity": 75,
+    "description": "A timeless set of colorful Lego bricks that encourages creativity and problem-solving. Kids can build anything they imagine, from houses to vehicles.",
+    "pictureURL": "https://i.ibb.co.com/qMMWthSr/f38f4a1bcba88618477655a31b877bcc.jpg",
+    "subCategory": "Building Blocks"
+  },
+ {
+    "toyId": 2,
+    "toyName": "Hot Wheels Track",
+    "sellerName": "SpeedyToys",
+    "sellerEmail": "info@speedytoys.com",
+    "price": 34.95,
+    "rating": 4.5,
+    "availableQuantity": 120,
+    "description": "An action-packed track set featuring loops, jumps, and fast-paced racing fun. Includes 2 exclusive Hot Wheels cars.",
+    "pictureURL": "https://i.ibb.co.com/fz0tdKHY/100187534d6805a2357962620e07e2f9.jpg",
+    "subCategory": "Vehicles"
+  },
+  {
+    "toyId": 3,
+    "toyName": "Barbie Dreamhouse",
+    "sellerName": "PinkWorld Toys",
+    "sellerEmail": "support@pinkworld.com",
+    "price": 129.99,
+    "rating": 4.8,
+    "availableQuantity": 30,
+    "description": "A 3-story dream house with fully furnished rooms, working elevator, and lights. Perfect for creative storytelling play.",
+    "pictureURL": "https://i.ibb.co.com/1txYsMDr/bd758309562973880d3bd2f8b6371f3b.jpg",
+    "subCategory": "Dolls"
+  },
+  {
+    "toyId": 4,
+    "toyName": "Nerf Elite Blaster",
+    "sellerName": "BattleZone Supplies",
+    "sellerEmail": "sales@battlezone.com",
+    "price": 59.49,
+    "rating": 4.6,
+    "availableQuantity": 60,
+    "description": "High-performance Nerf blaster with motorized rapid-fire action and 20 foam darts. Great for outdoor play.",
+    "pictureURL": "https://i.ibb.co.com/4g1GfbCn/3761a5488e2f6b5ecdce8d862339c819.jpg",
+    "subCategory": "Action & Battle"
+  },
+  {
+    "toyId": 5,
+    "toyName": "Play-Doh Mega Fun Set",
+    "sellerName": "CreativeKids Store",
+    "sellerEmail": "hello@creativekids.com",
+    "price": 24.99,
+    "rating": 4.4,
+    "availableQuantity": 100,
+    "description": "A colorful set of 20 Play-Doh tubs with fun shape cutters and tools. Boosts imagination and motor skills.",
+    "pictureURL": "https://i.ibb.co.com/Hfyj30MV/0f3b006079fe5275a4bac7664ef2741a.jpg",
+    "subCategory": "Art & Craft"
+  },
+  {
+    "toyId": 6,
+    "toyName": "RC Monster Truck",
+    "sellerName": "RoboDrive",
+    "sellerEmail": "support@robodrive.com",
+    "price": 79.99,
+    "rating": 4.9,
+    "availableQuantity": 45,
+    "description": "Powerful remote-controlled monster truck with 4-wheel drive, shock absorbers, and 40-minute battery life.",
+    "pictureURL": "https://i.ibb.co.com/21qKsrQk/5098228c04d3104e12368530dd0931f0.jpg",
+    "subCategory": "Remote Control"
+  }
+]
+
